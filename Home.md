@@ -17,7 +17,7 @@ Librairies utilisées pour la mise en forme : Bootstrap 4, Material Design Angul
 
 Principal challenge : transmettre les modifications du panier à tous les composants.
 
-Pour cela, j'ai utilisé mis en place des events et des observables proposés par Angular.
+Pour cela, j'ai mis en place des events et des observables proposés par Angular.
 
 Temps estimé passé sur ce projet : 20h.
 
